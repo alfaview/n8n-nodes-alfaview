@@ -1,0 +1,69 @@
+{
+	"name": "@alfaview-integrations/n8n-nodes-alfaview",
+	"version": "0.3.0",
+	"description": "n8n nodes for alfaview: rooms, meetings, personal guest links and attendance reports.",
+	"license": "MIT",
+	"homepage": "https://github.com/alfaview/n8n-nodes-alfaview#readme",
+	"bugs": {
+		"url": "https://github.com/alfaview/n8n-nodes-alfaview/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"alfaview"
+	],
+	"author": {
+		"name": "alfaview Video Conferencing Systems GmbH & Co. KG",
+		"email": "support@alfaview.com",
+		"url": "https://www.alfaview.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/alfaview/n8n-nodes-alfaview.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease",
+		"typecheck": "tsc --noEmit -p tsconfig.test.json",
+		"test": "jest",
+		"docs:operations": "node scripts/write-operations-doc.mjs"
+	},
+	"files": [
+		"dist",
+		"!dist/tsconfig.tsbuildinfo",
+		"docs",
+		"CHANGELOG.md",
+		"TRADEMARKS.md"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/AlfaviewApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Alfaview/Alfaview.node.js",
+			"dist/nodes/AlfaviewTrigger/AlfaviewTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "0.54.3",
+		"@types/jest": "^30.0.0",
+		"eslint": "9.32.0",
+		"jest": "^30.5.2",
+		"prettier": "3.6.2",
+		"release-it": "^19.0.4",
+		"ts-jest": "^29.4.14",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

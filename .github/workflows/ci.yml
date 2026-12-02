@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
+# Runs the gates of the package on each push and pull request. publish.yml
+# runs the same gates before it publishes a version.
+#
+# This repository is a copy of the source repository of alfaview. A pull
+# request is not merged here: when a maintainer accepts the change, the
+# maintainer applies it in the source repository, and a later release brings it
+# here. CONTRIBUTING.md says more.
+#
+# Every action is pinned to a full commit SHA, with its version in a comment.
+
+name: CI
+
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+
+permissions:
+  contents: read
+
+# A new run for the same branch or pull request stops the run before it.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    name: Gates
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          # Node 24: isolated-vm, a dependency of n8n-workflow, needs Node 24 or later.
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install the dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      - name: Pack
+        run: npm pack

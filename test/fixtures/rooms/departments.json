@@ -1,0 +1,26 @@
+{
+  "data": [
+    {
+      "id": "8e1f2a3b-4c5d-5e6f-8a7b-9c0d1e2f3a4b",
+      "displayName": "Sales",
+      "type": "department",
+      "sort": 1,
+      "createdAt": "2026-08-01T08:00:00Z",
+      "createdBy": "6c1d9e4f-2a7b-5c3d-9e8f-0a1b2c3d4e5f",
+      "managed": false,
+      "waitingRoomEnabled": false,
+      "features": {}
+    },
+    {
+      "id": "1d2e3f4a-5b6c-5d7e-8f9a-0b1c2d3e4f5a",
+      "displayName": "Advisory",
+      "type": "department",
+      "sort": 2,
+      "createdAt": "2026-08-01T08:05:00Z",
+      "createdBy": "6c1d9e4f-2a7b-5c3d-9e8f-0a1b2c3d4e5f",
+      "managed": false,
+      "waitingRoomEnabled": false,
+      "features": {}
+    }
+  ]
+}

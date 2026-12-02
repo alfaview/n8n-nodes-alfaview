@@ -1,0 +1,16 @@
+{
+  "disableCameraOff": "default",
+  "sixteenByNineVideos": "enabled",
+  "centeredVideoGrid": "default",
+  "allowCopyRoomInfo": "default",
+  "sortVideoGridAlphabetically": "default",
+  "raiseHands": "enabled",
+  "showRaisedHandsOnlyToModerators": "default",
+  "shareContentOnlyToModerators": "default",
+  "blockWebclient": "disabled",
+  "disableMiniWindow": "default",
+  "disableJoinAndLeaveNotifications": "default",
+  "localRecording": "default",
+  "liveStreaming": "default",
+  "examScreenshare": "default"
+}

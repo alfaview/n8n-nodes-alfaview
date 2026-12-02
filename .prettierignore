@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
+# The OpenAPI spec of the alfaview API, kept byte for byte as alfaview publishes it.
+spec/
+# The API answers of the tests, kept byte for byte.
+test/fixtures/
+# Generated modules of the node and its tests, kept byte for byte. A formatter must not change them.
+nodes/Alfaview/shared/
+test/shared/
+# The reference of the operations, which `npm run docs:operations` writes from the node descriptions.
+docs/operations.md

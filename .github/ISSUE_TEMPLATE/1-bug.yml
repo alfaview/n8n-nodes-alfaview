@@ -1,0 +1,45 @@
+# SPDX-FileCopyrightText: 2026 alfaview Video Conferencing Systems GmbH & Co. KG
+# SPDX-License-Identifier: MIT
+
+name: Bug report
+description: Report a problem with the package.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste an API key, an access token or a configuration file into this form. Other people can read each issue.
+
+        Report a vulnerability as the [security policy](https://github.com/alfaview/n8n-nodes-alfaview/security/policy) describes, not in an issue.
+  - type: input
+    id: version
+    attributes:
+      label: Version of the package
+      description: The version that shows the problem. The command `npm ls @alfaview-integrations/n8n-nodes-alfaview` in the nodes folder of n8n, `~/.n8n/nodes`, shows it.
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Version of n8n
+      description: The version of your n8n server, and how it runs, such as in Docker or from npm.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Settings
+      description: The node and its operation, or the trigger event. The option Personal data of the credential, the time zone of the workflow, and the Time Zone field of the step when it has a value. Write the values, not the credential.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: The steps that show the problem, the result that you expect and the result that you get.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Message
+      description: The message of the failed node and the description of the error, from the output of the node or from the execution of the workflow. Replace each name and each email address with a placeholder.
+      render: text

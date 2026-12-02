@@ -1,0 +1,15 @@
+# The copyright and the license of each file that holds no SPDX lines, by the REUSE
+# specification (https://reuse.software/spec-3.3/). The n8n linter in strict mode needs the exact
+# default text of eslint.config.mjs. The alfaview logo is a brand asset: the MIT license does not
+# apply to it (TRADEMARKS.md).
+version = 1
+
+[[annotations]]
+path = ["**.json", "**.md", "eslint.config.mjs"]
+SPDX-FileCopyrightText = "2026 alfaview Video Conferencing Systems GmbH & Co. KG"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["nodes/Alfaview/alfaview.svg", "nodes/Alfaview/alfaview.dark.svg"]
+SPDX-FileCopyrightText = "2026 alfaview Video Conferencing Systems GmbH & Co. KG"
+SPDX-License-Identifier = "LicenseRef-alfaview-brand"

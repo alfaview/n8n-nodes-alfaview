@@ -1,0 +1,18 @@
+{
+	"node": "@alfaview-integrations/n8n-nodes-alfaview.alfaviewTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://support.alfaview.com/en/developers/request-your-api-credentials/"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://www.npmjs.com/package/@alfaview-integrations/n8n-nodes-alfaview"
+			}
+		]
+	}
+}
