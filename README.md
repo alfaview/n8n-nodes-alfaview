@@ -26,7 +26,8 @@ at the next poll, not at the moment when it occurs.
 
 ## Requirements
 
-- An n8n server that you host yourself, with n8n 2.16 or later, and the role owner or admin on it.
+- An [n8n server that you host yourself](https://docs.n8n.io/hosting/), with n8n 2.16 or later,
+  and the role owner or admin on it.
   Only these roles install [community nodes](https://docs.n8n.io/integrations/community-nodes/).
   n8n Cloud offers only the community nodes that n8n verified, and n8n did not verify this package.
 - An alfaview user with the company ID, the client ID and the API key of the alfaview API
@@ -44,8 +45,10 @@ Install the package in the n8n editor. Then add the credential, and run one node
    unverified code, then select **Install**. n8n shows the package in the list of
    **Community Nodes**.
 3. Open a workflow and add the node **alfaview** with Room > Get Many.
-4. Create a credential **Alfaview API** with Company ID, Client ID and API Key. Select **Save**.
-   n8n tests the credential: it signs in and reads the alfaview user of the API key.
+4. Create a credential **Alfaview API** with Company ID, Client ID and API Key
+   ([how to get them](https://support.alfaview.com/en/for-it-administration/advanced-configurations/generate-api-credentials/)).
+   Select **Save**. n8n tests the credential: it signs in and reads the alfaview user of the API
+   key.
 5. In Filters, set Room Name to the name of a room that the alfaview user can see. Then run the
    node.
 
@@ -72,14 +75,20 @@ the update.
 
 ## Credentials
 
-The credential **Alfaview API** signs in with the API key of a dedicated alfaview user:
+The credential **Alfaview API** signs in with the API key of a dedicated alfaview user.
 
-| Field | Value |
-| --- | --- |
-| Company ID | The alfaview company ID |
-| Client ID | The alias of the API key |
-| API Key | The API key |
-| Personal data | Include, the default, or Leave out ([Personal data](#personal-data)) |
+1. Create a credential **Alfaview API** with these values
+   ([how to get them](https://support.alfaview.com/en/for-it-administration/advanced-configurations/generate-api-credentials/)):
+
+   | Field | Value |
+   | --- | --- |
+   | Company ID | The alfaview company ID |
+   | Client ID | The alias of the API key |
+   | API Key | The API key |
+   | Personal data | Include, the default, or Leave out ([Personal data](#personal-data)) |
+
+2. Select **Save**. n8n tests the credential: it signs in and reads the alfaview user of the API
+   key.
 
 n8n signs in to alfaview for you and stays signed in. It renews the access on its own, about every
 12 hours. Every workflow that uses the credential shares the access. After you change Company ID,

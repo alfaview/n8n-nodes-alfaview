@@ -1,6 +1,6 @@
 {
 	"name": "@alfaview-integrations/n8n-nodes-alfaview",
-	"version": "0.3.0",
+	"version": "0.4.0",
 	"description": "n8n nodes for alfaview: rooms, meetings, personal guest links and attendance reports.",
 	"license": "MIT",
 	"homepage": "https://github.com/alfaview/n8n-nodes-alfaview#readme",
@@ -37,7 +37,8 @@
 		"!dist/tsconfig.tsbuildinfo",
 		"docs",
 		"CHANGELOG.md",
-		"TRADEMARKS.md"
+		"TRADEMARKS.md",
+		"sbom.cdx.json"
 	],
 	"publishConfig": {
 		"access": "public"
